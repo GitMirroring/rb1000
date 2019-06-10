@@ -18,6 +18,14 @@ it uses also QT4 and sqlite3
  rb1000 as server
  pvbrowser as client (provided by the pvbrowser suit)
 
+5.-configuring database
+
+execute:
+```
+sqlite3 users.DB < users.sql
+```
+for having a working copy of the users database.
+
 # Images license
 
 ./images/banner_logo.png
